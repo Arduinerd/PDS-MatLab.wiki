@@ -1,0 +1,1 @@
+MatLab stands for Mathematical Laboratory and is the application typically used in most engineering fields.  It is capable of performing functions similar both to a programming language and an advanced calculator.  In addition to the functionality built into the system, there are many toolboxes to install.
