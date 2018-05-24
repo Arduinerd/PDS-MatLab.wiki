@@ -1,8 +1,8 @@
 # PDS MatLab Tutorial
 ### By: Christopher Kiel
+***
 
-
-PICTURE   
+![MATLAB LOGO](https://engineering.usu.edu/images/logos-wordmarks/matlab.png)   
 
 **What is MatLab?**  
 
